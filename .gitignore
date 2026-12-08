@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.pglite/
+.env*
+!.env.example
+# données clients : ne pas publier
+data/
+next-env.d.ts
+*.tsbuildinfo

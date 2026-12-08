@@ -1,0 +1,6 @@
+# ne jamais envoyer sur le serveur : données clients et secrets
+data/
+.pglite/
+.env*
+node_modules/
+.next/
